@@ -1,0 +1,25 @@
+name: Nyx
+categories:
+  - linter
+tags:
+  - c
+  - cpp
+  - go
+  - java
+  - javascript
+  - php
+  - python
+  - ruby
+  - rust
+  - typescript
+  - ci
+  - security
+license: GPL-3.0
+types:
+  - cli
+source: https://github.com/nyx-sec/nyx
+homepage: https://nyxsec.dev/scanner
+description: >-
+  Local-first static and dynamic security analyzer with cross-file taint
+  tracking and sandboxed runtime verification. Scan locally or in CI,
+  export findings as SARIF, and triage findings in a local browser UI.
